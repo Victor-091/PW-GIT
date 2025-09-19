@@ -1,3 +1,2 @@
- ## Última actualización
-     Editado desde GitHub web interface
-     ```
+## Última actualización  
+Editado desde GitHub web interface
